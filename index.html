@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Deeksha ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP TASKBAR -->
+<div class="topbar">
+    <div class="brand">Deekshu 💖</div>
+
+    <button onclick="nextPage('page1')">🏠 Home</button>
+    <button onclick="nextPage('heartPage')">❤️ Heart</button>
+    <button onclick="nextPage('lovePage')">💘 Love</button>
+</div>
+
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- PAGE 1 -->
+<section id="page1" class="page active">
+    <div class="container">
+     <div class="home-title-wrapper">
+    <img src="mochi.gif" alt="Mochi Cat" class="mochi-gif">
+    <h1>Hello Deeksha 💖</h1>
+</div>
+
+<p>I made something special just for you...</p>
+<p>
+Some people come into our lives  
+and quietly change everything.  
+You did that to mine.  
+So this little world… is just for you.
+</p>
+
+        <button onclick="startMusic(); nextPage('page2')">Continue</button>
+        
+    </div>
+    <div class="home-particles"></div>
+
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2" class="page">
+    <div class="container">
+        <h1>Deeksha, Will You Be My Valentine? 💍❤️</h1>
+        <img src="valentine.gif" alt="Valentine GIF" class="valentine-gif">
+
+        <button onclick="showYesPopup()">Yes 💕</button>
+        <button class="no" onclick="nextPage('page4')">No 😅</button>
+    </div>
+</section>
+
+<!-- YES POPUP -->
+<section id="yesPopup" class="page">
+    <div class="romantic-container">
+        <h1>You have chosen Yes ❤️</h1>
+        <p>Please check again before I'll get killed by you 🥺💘💞</p>
+        <button onclick="nextPage('page2')">Back 🔙</button>
+        <button onclick="nextPage('envelopePage')">Confirm 💖</button>
+    </div>
+</section>
+
+<!-- ENVELOPE PAGE -->
+<section id="envelopePage" class="page">
+    <div class="animation-area">
+
+        <div id="heart" class="heart"></div>
+
+        <div class="envelope-wrapper" id="wrapper">
+            <div class="envelope" id="envelope">
+                <div class="flap"></div>
+                <div class="letter">
+                    Please confirm 💌 <br><br>
+                    then he'll receive your message ❤️
+                </div>
+            </div>
+        </div>
+
+        <button id="finalConfirm" onclick="closeAndSend()">Confirm 💖</button>
+    </div>
+</section>
+
+<!-- HEART PAGE -->
+<section id="heartPage" class="page heart-page">
+
+    <!-- Big Beating Heart -->
+    <div class="big-heart" id="mainHeart" onclick="openCollage()"></div>
+
+    <!-- 6 Image Romantic Layout -->
+    <div class="heart-collage" id="heartCollage">
+
+        <div class="photo"><img src="img1.jpg"></div>
+        <div class="photo"><img src="img2.jpg"></div>
+        <div class="photo center"><img src="img3.jpg"></div>
+
+        <div class="photo"><img src="img4.jpg"></div>
+        <div class="photo"><img src="img5.jpg"></div>
+        <div class="photo"><img src="img6.jpg"></div>
+
+    </div>
+    <!-- Fullscreen Image Viewer -->
+<div id="imageViewer" class="image-viewer">
+    <span onclick="closeViewer()">✖</span>
+    <img id="viewerImg">
+</div>
+
+<!-- Floating Petals -->
+<div id="petals"></div>
+
+
+</section>
+
+
+<!-- FINAL PAGE -->
+<section id="finalPage" class="page final-page">
+    <div class="romantic-container final-card">
+        <h1>Avik received your message ❤️</h1>
+        <p>Now he is all yours 💘🥹</p>
+        <button onclick="goHome()">Go To Home 🏠</button>
+    </div>
+
+    <div id="romanticEffects" class="romantic-effects"></div>
+</section>
+<!-- LOVE PAGE -->
+<section id="lovePage" class="page">
+    <div class="container">
+
+        <div class="love-layout">
+
+            <!-- LEFT IMAGE -->
+            <div class="love-frame">
+                <img src="love.jpg" alt="Love Image">
+            </div>
+
+            <!-- RIGHT TEXT BOX -->
+          <div class="love-text-box">
+
+    <div class="love-text-wrapper">
+        <h1>
+            Deeksha, I will always take care of you  
+            and always love you so much  
+            <span class="love-heart">❤️</span>
+        </h1>
+
+        <img src="mochi.gif" alt="Mochi Cat" class="love-mochi">
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+
+<!-- NO PAGE -->
+<section id="page4" class="page">
+    <div class="romantic-container">
+        <h1>Deeksha, it doesn't mean that I'll stop loving you ❤️</h1>
+        <p>Maybe today is not my day... But I still have 3 more years to try 💫</p>
+        <button onclick="nextPage('page2')">Go Back 💌</button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
